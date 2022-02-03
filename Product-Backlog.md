@@ -2,7 +2,7 @@
 
 * Som en konsument vill jag titta på utbud för att se vad webbplatsen erbjuder.
 
-* Som en konsument vill jag ha någonting likt "Mina sidor" och kunna redigera min kontoinformation.
+* Som en konsument vill jag ha någonting likt "Mina sidor" för att kunna redigera min kontoinformation.
 
 * Som en konsument vill jag kunna få uppdateringar om bra erbjudande för utvalda produkter.
 
