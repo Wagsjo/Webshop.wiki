@@ -20,7 +20,7 @@
 
 * Som en konsument vill jag kunna betala för min beställning på ett säkert sätt så att jag kan känna mig trygg.
 
-* Som en konsument vill jag kunna jämföra produkterna som finns i hemsidan.
+* Som en konsument vill jag kunna jämföra produkterna som finns på hemsidan för att enklare kunna bestämma vad jag vill ha.
 
 * Som konsument vill jag kunna se min kundkorg så att jag kan handla på nätet på ett smidigt sätt.
 
