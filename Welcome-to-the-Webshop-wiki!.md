@@ -2,6 +2,8 @@
 
 * Som en konsument vill jag titta på utbud för att se vad webbplatsen erbjuder.
 
+* Som en konsument vill jag ha någonting likt "Mina sidor" och kunna redigera min kontoinformation.
+
 * Som en konsument vill jag kunna få uppdateringar om bra erbjudande för utvalda produkter.
 
 * Som en konsument vill jag kunna navigera bland produkter så att jag enkelt kan hitta det jag vill ha.
@@ -14,7 +16,7 @@
 
 ## Sprint 2
 
-* Som en konsument vill jag ha någonting likt "Mina sidor" för att få en överblick över pågående/tidigare beställningar samt kunna redigera min kontoinformation.
+* Mina sidor där jag kan få en överblick över pågående/tidigare beställningar.
 
 * Som en konsument vill jag kunna betala för min beställning på ett säkert sätt så att jag kan känna mig trygg.
 
