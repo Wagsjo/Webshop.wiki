@@ -6,8 +6,6 @@
 
 * Som en konsument vill jag kunna få uppdateringar om bra erbjudande för utvalda produkter.
 
-* Som en konsument vill jag att min varukorg ska sparas om jag somnar under shopping.
-
 * Som en konsument vill jag kunna navigera bland produkter så att jag enkelt kan hitta det jag vill ha.
 
 * Som en konsument vill jag kunna spara produkterna som jag är intresserad av till senare så att jag kan kanske köpa dem vid ett senare tillfälle.
