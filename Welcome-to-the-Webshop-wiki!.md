@@ -2,8 +2,6 @@
 
 * Som en konsument vill jag titta på utbud för att se vad webbplatsen erbjuder.
 
-* Som en konsument vill jag kunna spela ett litet spel medans jag väntar på att saker ska komma i lager / annan aktivitet.
-
 * Som en konsument vill jag kunna få uppdateringar om bra erbjudande för utvalda produkter.
 
 * Som en konsument vill jag kunna navigera bland produkter så att jag enkelt kan hitta det jag vill ha.
@@ -23,3 +21,6 @@
 * Som en konsument vill jag kunna jämföra produkterna som finns i hemsidan.
 
 * Som konsument vill jag kunna se min kundkorg så att jag kan handla på nätet på ett smidigt sätt.
+
+* Som en konsument vill jag kunna spela ett litet spel medans jag väntar på att saker ska komma i lager / annan aktivitet.
+
