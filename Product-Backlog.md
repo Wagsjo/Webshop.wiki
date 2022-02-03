@@ -10,9 +10,9 @@
 
 * Som en konsument vill jag kunna spara produkterna som jag är intresserad av till senare så att jag kan kanske köpa dem när det passar mig.
 
-* Som en konsument vill jag se vem som står bakom Webshoppen så att jag känner förtroende för säljaren och kan kontakta dem vid eventuella frågor.
+* Som en konsument vill jag se vem som står bakom Webshoppen så att jag känner förtroende för dem.
 
-* Som en konsument vill jag att det ska vara lätt att kontakta företaget.  
+* Som en konsument vill jag att det ska vara lätt att kontakta företaget så att jag kan få svar på eventuella frågor.
 
 ## Sprint 2
 
