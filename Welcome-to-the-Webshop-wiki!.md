@@ -10,6 +10,8 @@
 
 * Som en konsument vill jag kunna spara produkterna som jag är intresserad av till senare så att jag kan kanske köpa dem vid ett senare tillfälle.
 
+* Som en konsument vill jag Se vem som står bakom Webshoppen.
+
 ## Sprint 2
 
 * Som en konsument vill jag ha någonting likt "Mina sidor" för att få en överblick över pågående/tidigare beställningar samt kunna redigera min kontoinformation.
