@@ -10,7 +10,7 @@
 
 * Som en konsument vill jag kunna navigera bland produkter så att jag enkelt kan hitta det jag vill ha.
 
-* Som en konsument vill jag kunna spara produkterna som jag är intresserad av till senare så att jag kan kanske köpa dem senare istället.
+* Som en konsument vill jag kunna spara produkterna som jag är intresserad av till senare så att jag kan kanske köpa dem vid ett senare tillfälle.
 
 * Som en konsument vill jag kunna jämföra produkterna som finns i hemsidan.
 
