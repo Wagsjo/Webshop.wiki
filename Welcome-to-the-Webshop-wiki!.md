@@ -12,10 +12,10 @@
 
 * Som en konsument vill jag kunna spara produkterna som jag är intresserad av till senare så att jag kan kanske köpa dem vid ett senare tillfälle.
 
-* Som en konsument vill jag kunna jämföra produkterna som finns i hemsidan.
-
 ## Sprint 2
 
 * Som en konsument vill jag ha någonting likt "Mina sidor" för att få en överblick över pågående/tidigare beställningar samt kunna redigera min kontoinformation.
 
 * Som en konsument vill jag kunna betala för min beställning på ett säkert sätt så att jag kan känna mig trygg.
+
+* Som en konsument vill jag kunna jämföra produkterna som finns i hemsidan.
