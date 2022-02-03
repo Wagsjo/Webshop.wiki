@@ -1,6 +1,6 @@
 ## Sprint 1
 
-* Som en konsument vill jag titta på utbud och handla på nätet
+* Som en konsument vill jag titta på utbud.
 
 * Som en konsument vill jag kunna spela ett litet spel medans jag väntar på att saker ska komma i lager / annan aktivitet.
 
@@ -19,3 +19,5 @@
 * Som en konsument vill jag kunna betala för min beställning på ett säkert sätt så att jag kan känna mig trygg.
 
 * Som en konsument vill jag kunna jämföra produkterna som finns i hemsidan.
+
+* Som konsument vill jag kunna se min kundkorg så att jag kan handla på nätet på ett smidigt sätt.
