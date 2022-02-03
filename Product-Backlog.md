@@ -4,7 +4,7 @@
 
 * Som en konsument vill jag ha någonting likt "Mina sidor" för att kunna redigera min kontoinformation.
 
-* Som en konsument vill jag kunna få uppdateringar om bra erbjudande för utvalda produkter.
+* Som en konsument vill jag kunna få uppdateringar om erbjudanden för utvalda produkter så att jag kan få en bild över bra deals.
 
 * Som en konsument vill jag kunna navigera bland produkter så att jag enkelt kan hitta det jag vill ha.
 
