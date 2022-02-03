@@ -1,6 +1,6 @@
 ## Sprint 1
 
-* Som en konsument vill jag titta på utbud.
+* Som en konsument vill jag titta på utbud för att se vad som webbplatsen erbjuder.
 
 * Som en konsument vill jag kunna spela ett litet spel medans jag väntar på att saker ska komma i lager / annan aktivitet.
 
