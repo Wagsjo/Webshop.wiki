@@ -16,7 +16,7 @@
 
 ## Sprint 2
 
-* Mina sidor där jag kan få en överblick över pågående/tidigare beställningar.
+* Som en konsument vill jag ha "Mina sidor" så att jag kan få en överblick över pågående/tidigare beställningar.
 
 * Som en konsument vill jag kunna betala för min beställning på ett säkert sätt så att jag kan känna mig trygg.
 
