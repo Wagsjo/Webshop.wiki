@@ -1,6 +1,6 @@
 ## Sprint 1
 
-* Som en konsument vill jag se vilka djur som behöver ett hem för att se vad webbplatsen erbjuder.
+* Som en konsument vill jag se vilka djur som behöver ett hem för att se vilka djur som söker ett hem på webbplatsen.
 
 * Som en konsument vill jag ha någonting likt "Mina sidor" för att kunna redigera min kontoinformation.
 
