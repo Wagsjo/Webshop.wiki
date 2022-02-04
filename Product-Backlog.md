@@ -26,3 +26,5 @@
 
 * Som en konsument vill jag kunna spela ett litet spel medans jag väntar på att saker ska komma i lager / annan aktivitet.
 
+* Som en administratör vill jag kunna se ordrar och djuren som finns hos oss för att underlätta mitt dagliga arbete och för att kunna ha översikt.
+
