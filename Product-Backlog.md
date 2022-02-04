@@ -1,26 +1,26 @@
 ## Sprint 1
 
-* Som en konsument vill jag titta på utbud för att se vad webbplatsen erbjuder.
+* Som en konsument vill jag se vilka djur som behöver ett hem för att se vad webbplatsen erbjuder.
 
 * Som en konsument vill jag ha någonting likt "Mina sidor" för att kunna redigera min kontoinformation.
 
-* Som en konsument vill jag kunna få uppdateringar om erbjudanden för utvalda produkter så att jag kan få en bild över bra deals.
+* Som en konsument vill jag kunna få uppdateringar om erbjudanden om djur som akut söker ett hem så att jag kan få en bild över detta.
 
-* Som en konsument vill jag kunna navigera bland produkter så att jag enkelt kan hitta det jag vill ha.
+* Som en konsument vill jag kunna navigera bland djur så att jag enkelt kan hitta den som passar mig och min livsstil.
 
-* Som en konsument vill jag kunna spara produkterna som jag är intresserad av till senare så att jag kan kanske köpa dem när det passar mig.
+* Som en konsument vill jag kunna spara djur som jag är intresserad av till senare så att jag kan kanske komma tillbaka till webbplatsen när det passar mig.
 
 * Som en konsument vill jag se vem som står bakom Webshoppen så att jag känner förtroende för dem.
 
-* Som en konsument vill jag att det ska vara lätt att kontakta företaget så att jag kan få svar på eventuella frågor.
+* Som en konsument vill jag att det ska vara lätt att kontakta företaget så att jag kan få svar på eventuella frågor om djuren.
 
 ## Sprint 2
 
 * Som en konsument vill jag ha "Mina sidor" så att jag kan få en överblick över pågående/tidigare beställningar.
 
-* Som en konsument vill jag kunna betala för min beställning på ett säkert sätt så att jag kan känna mig trygg.
+* Som en konsument vill jag kunna betala för mitt djur på ett säkert sätt så att jag kan känna mig trygg.
 
-* Som en konsument vill jag kunna jämföra produkterna som finns på hemsidan för att enklare kunna bestämma vad jag vill ha.
+* Som en konsument vill jag kunna jämföra djuren som finns på hemsidan för att enklare kunna förstå vilken som skulle vilja bo hos mig.
 
 * Som konsument vill jag kunna se min kundkorg så att jag kan handla på nätet på ett smidigt sätt.
 
