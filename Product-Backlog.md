@@ -10,8 +10,6 @@
 
 * Som en konsument vill jag kunna spara djur som jag är intresserad av till senare så att jag kan kanske komma tillbaka till webbplatsen när det passar mig.
 
-* Som en konsument vill jag se vem som står bakom webbplatsen så att jag känner förtroende för dem och djurens välmående.
-
 * Som en konsument vill jag att det ska vara lätt att kontakta företaget så att jag kan få svar på eventuella frågor om djuren eller processen.
 
 ## Sprint 2
@@ -27,4 +25,6 @@
 * Som en konsument vill jag kunna spela ett litet spel medans jag väntar på att saker ska komma i lager / annan aktivitet.
 
 * Som en administratör vill jag kunna se ordrar och djuren som finns hos oss för att underlätta mitt dagliga arbete och för att kunna ha översikt.
+
+* Som en konsument vill jag se vem som står bakom webbplatsen så att jag känner förtroende för dem och djurens välmående.
 
