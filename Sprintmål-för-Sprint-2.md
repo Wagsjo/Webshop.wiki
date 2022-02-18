@@ -1,0 +1,1 @@
+Produkten ska ha alla nödvändiga funktioner för lansering.
