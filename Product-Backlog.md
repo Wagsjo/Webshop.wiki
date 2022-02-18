@@ -20,7 +20,7 @@
 
 * Som en konsument vill jag kunna kategorisera djuren som finns på hemsidan för att enklare kunna förstå vilken som skulle vilja bo hos mig.
 
-* Som konsument vill jag kunna se min kundkorg så att jag kan handla på nätet på ett smidigt sätt.
+* Som konsument vill jag kunna se vilka intresseanmälningar jag har gjort.
 
 * Som en konsument vill jag kunna spela ett litet spel medans jag väntar på att saker ska komma i lager / annan aktivitet.
 
