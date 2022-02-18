@@ -18,7 +18,7 @@
 
 * Som en konsument vill jag kunna betala för mitt djur på ett säkert sätt så att jag kan känna mig trygg.
 
-* Som en konsument vill jag kunna jämföra djuren som finns på hemsidan för att enklare kunna förstå vilken som skulle vilja bo hos mig.
+* Som en konsument vill jag kunna kategorisera djuren som finns på hemsidan för att enklare kunna förstå vilken som skulle vilja bo hos mig.
 
 * Som konsument vill jag kunna se min kundkorg så att jag kan handla på nätet på ett smidigt sätt.
 
