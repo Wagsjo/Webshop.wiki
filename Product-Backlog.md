@@ -18,8 +18,6 @@
 
 * Som en konsument vill jag att det ska synas vilka djur som är bokade så att jag kan få en överblick över vilka djur som är tillgängliga.
 
-* Som en konsument vill jag kunna betala för mitt djur på ett säkert sätt så att jag kan känna mig trygg.
-
 * Som en konsument vill jag kunna kategorisera djuren som finns på hemsidan för att enklare kunna förstå vilken som skulle vilja bo hos mig.
 
 * Som konsument vill jag kunna se min kundkorg så att jag kan handla på nätet på ett smidigt sätt.
@@ -27,5 +25,5 @@
 * Som en konsument vill jag kunna spela ett litet spel medans jag väntar på att saker ska komma i lager / annan aktivitet.
 
 (* Som en administratör vill jag kunna se ordrar och djuren som finns hos oss för att underlätta mitt dagliga arbete och för att kunna ha översikt.)
-
+(* Som en konsument vill jag kunna betala för mitt djur på ett säkert sätt så att jag kan känna mig trygg.)
 
