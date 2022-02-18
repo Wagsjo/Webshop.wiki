@@ -1,4 +1,4 @@
-## Sprint 1
+## Sprint 1 - KLART MED ALLA
 
 * Som en konsument vill jag se vilka djur som söker ett hem för att få en överblick över webbplatsen.
 
