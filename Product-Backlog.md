@@ -14,7 +14,7 @@
 
 ## Sprint 2
 
-* Som en konsument vill jag ha "Mina sidor" så att jag kan få en överblick över pågående/tidigare beställningar.
+* Som en konsument vill jag ha "Mina sidor" så att jag kan få en överblick över tidigare beställningar.
 
 * Som en konsument vill jag att det ska synas vilka djur som är bokade så att jag kan få en överblick över vilka djur som är tillgängliga.
 
